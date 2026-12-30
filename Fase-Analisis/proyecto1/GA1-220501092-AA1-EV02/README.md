@@ -6,7 +6,30 @@
 ¡No necesitas dibujar a mano ni mover cajitas por horas! Usaremos **Inteligencia Artificial + PlantUML** para generar un diagrama profesional en 2 minutos.
 
 ### Paso A: Pide el código a la IA
-Usa el **Prompt Maestro** que te dejamos en la [📄 Guía de Prompt para IA](./GUIA_PROM_IA_PLANTUML.md).
+Usa el **Prompt Maestro**
+Actúa como un Analista de Sistemas Senior del SENA experto en Ingeniería de Requisitos. Tu tarea es generar el código en sintaxis PlantUML para un "Diagrama de Contexto" basado en la Teoría General de Sistemas (TGS) para una empresa ficticia llamada "Muebles No Te Sientes", la cual se dedica a la venta de muebles de contado y a crédito.
+
+El diagrama debe tener exactamente 3 bloques rectangulares principales con los siguientes componentes:
+
+1. ENTORNO (color #FFEBEE): Debe incluir a la DIAN (Facturación Electrónica), Ley de Protección de Datos (1581 de 2012) y Proveedores de madera/telas.
+2. SISTEMA (en el centro, color #E8EAF6): Debe incluir los módulos de Registro de Clientes, Venta Contado/Crédito, Evaluación de Crédito, Control de Inventario y Cobranza y Cuotas. Dibuja flechas internas simples que muestren el flujo básico entre estos módulos.
+3. ACTORES (color #FFF9C4): Debe incluir al Cliente, Vendedor, Analista de Crédito y Contador.
+
+Reglas de relaciones OBLIGATORIAS:
+- El Cliente solicita el mueble al sistema de Registro.
+- El Vendedor registra la venta en el sistema.
+- El Analista de Crédito evalúa el crédito en el sistema.
+- El Contador genera la factura desde el sistema.
+- El Sistema reporta la facturación a la DIAN y protege los datos según la Ley.
+- RETROALIMENTACIÓN (Feedback): Es OBLIGATORIO dibujar una flecha que vaya del actor "Cliente" al módulo de "Cobranza y Cuotas" etiquetada como "Paga cuotas / Quejas / Encuestas", y una flecha de respuesta del sistema al cliente etiquetada como "Cronograma de pagos / Confirmación".
+
+Estilos obligatorios:
+- Usa `skinparam backgroundColor #FEFEFE`
+- Usa `skinparam defaultFontName Arial`
+- Usa `skinparam shadowing false`
+- Añade una nota al final del diagrama (note bottom) que diga textualmente: "FRONTERAS DEL SISTEMA:\nINCLUYE: Ventas, credito,\ninventario, cobranza\nEXCLUYE: Fabricacion propia".
+
+IMPORTANTE: Dame ÚNICAMENTE el bloque de código PlantUML (desde @startuml hasta @enduml). No incluyas 
 
 ### Paso B: Visualiza el Diagrama
 1. Copia el código que te dio la IA.
