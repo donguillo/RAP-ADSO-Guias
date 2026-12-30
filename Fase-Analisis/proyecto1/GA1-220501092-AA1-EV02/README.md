@@ -1,102 +1,25 @@
-# 🧩 Actividad 2: Identificación de Procesos Organizacionales (TGS)
+# 🧩 Actividad 2: Identificación de Procesos Organizacionales (TGS)  Otras Herramientas
 **Código de Evidencia:** `GA1-220501092-AA1-EV02`  
 **Proyecto:** Muebles No Te Sientes  
-**Base para:** EV03 (Mapa de Procesos)
 
-## 🎯 Objetivo
-Identificar los **elementos que intervienen** en el software "Muebles No Te Sientes" (actores, relaciones, entradas, procesos, salidas, retroalimentación y entorno) aplicando la **Teoría General de Sistemas (TGS)** y representarlo visualmente mediante un **Diagrama de Contexto**.
+### 🛠️ Otras Herramientas. CÓMO RESOLVER (Paso a Paso con IA + PlantUML)
+¡No necesitas dibujar a mano ni mover cajitas por horas! Usaremos **Inteligencia Artificial + PlantUML** para generar un diagrama profesional en 2 minutos.
 
----
+### Paso A: Pide el código a la IA
+Usa el **Prompt Maestro** que te dejamos en la [📄 Guía de Prompt para IA](./GUIA_PROM_IA_PLANTUML.md).
 
-## 💡 1. CÓMO COMPRENDER (El Contexto)
-La TGS nos dice que todo sistema tiene elementos interconectados. Para esta actividad, no solo debes listarlos, sino mostrar cómo interactúan. 
+### Paso B: Visualiza el Diagrama
+1. Copia el código que te dio la IA.
+2. Pégalo en el editor en vivo gratuito: **[planttext.com](https://www.planttext.com)**.
+3. Haz clic en "Generate Diagram" y descarga la imagen en **PNG**.
 
-| Elemento TGS | ¿Qué es? | Ejemplo en "Muebles No Te Sientes" |
-|--------------|----------|------------------------------------|
-| 📥 **Entradas** | Lo que ingresa al sistema | Solicitud del cliente, dinero, datos personales |
-| ⚙️ **Proceso** | Lo que transforma las entradas | Registro, evaluación de crédito, facturación |
-| 📤 **Salidas** | Lo que sale del sistema | Factura, mueble entregado, cronograma de cuotas |
-| 🔄 **Retroalimentación** | Info que regresa para mejorar | Pago de cuotas, quejas, encuestas de satisfacción |
-| 🌍 **Entorno** | Lo externo que afecta al sistema | Leyes de la DIAN, proveedores, competencia |
-| 👥 **Actores** | Quienes interactúan con el sistema | Cliente, vendedor, analista de crédito, etc. |
+### Paso C: Redacta el Documento
+Usa la **[Plantilla de Entregable](./Plantilla_Entregable_EV02.docx)** de este repositorio. Pega tu diagrama y describe cada elemento con tus propias palabras.
 
 ---
 
-## ⚠️ ¡DONDE TODOS SE CONFUNDEN! (Lee esto ANTES de empezar)
-
-1. **Confundir EV02 con EV03:**
-   - ❌ **MAL:** Hacer un mapa visual con flechas (eso es EV03).
-   - ✅ **BIEN:** Hacer un documento descriptivo que LISTE y DESCRIBA los elementos.
-
-2. **Olvidar la Retroalimentación:**
-   - El 70% de los aprendices pone Entradas → Proceso → Salidas y se olvida del Feedback.
-   - **Sin retroalimentación, el sistema no mejora.** En "Muebles No Te Sientes", la retroalimentación es el pago de cuotas, las quejas, las encuestas.
-
-3. **No identificar actores:**
-   - La guía pide explícitamente "actores responsables". Debes listarlos con su rol.
-
-4. **No definir fronteras:**
-   - ¿Qué hace el software y qué NO? Esto es crítico. Si no lo defines, el proyecto crece sin control (scope creep).
-
-5. **Copiar definiciones de Wikipedia:**
-   - El SENA usa detectores de plagio. Aplica los conceptos al proyecto real.
-
-6. **No mostrar las relaciones:**
-   - No basta con listar actores. Debes explicar CÓMO se relacionan entre sí.
-
-## 🛠️ Herramientas Recomendadas
-- **Google Docs o Word:** Para redactar el documento.
-- **draw.io (Diagrams.net):** Si quieres incluir un diagrama de contexto (opcional pero recomendado).
-- **Canva:** Para darle un diseño profesional al documento.
-
-## 📝 Paso a Paso para el Aprendiz
-
-### Paso 1: Lee el material de formación
-Revisa el componente "Caracterización de procesos" en el LMS del SENA.
-
-### Paso 2: Describe el software
-Escribe 1 párrafo explicando qué hará el software "Muebles No Te Sientes".
-
-### Paso 3: Identifica los elementos de la TGS
-Lista y describe:
-- Entradas (mínimo 5)
-- Proceso (mínimo 5 pasos)
-- Salidas (mínimo 5)
-- Retroalimentación (mínimo 3)
-- Entorno (mínimo 4 elementos externos)
-
-### Paso 4: Identifica los actores
-Crea una tabla con al menos 6 actores y su rol.
-
-### Paso 5: Describe las relaciones
-Explica cómo se conectan los actores entre sí y con el sistema.
-
-### Paso 6: Define las fronteras
-Indica claramente qué INCLUYE y qué EXCLUYE el software.
-
-### Paso 7: Estructura el documento
-- Portada
-- Introducción
-- Desarrollo (los puntos anteriores)
-- Conclusiones
-- Bibliografía
-
-### Paso 8: Convierte a PDF y entrega
-Usa la plantilla de entrega disponible en este repositorio.
-
-
-
-
-## 🚀 2. LA HERRAMIENTA SECRETA: PlantUML + IA
-Olvídate de pasar horas arrastrando cajitas y alineando flechas en draw.io o Word. Vamos a usar **PlantUML**, una herramienta que convierte **texto en diagramas profesionales**. 
-
-**¿Por qué es mejor?**
-1. **Velocidad:** La Inteligencia Artificial escribe el código por ti en 10 segundos.
-2. **Fácil de modificar:** Si el instructor te pide "agrega un actor Bodeguero", solo se lo pides a la IA, actualiza el código y el diagrama se redibuja solo.
-3. **Se ve profesional:** Estándar real de la industria del software.
-
-### 🎨 Ejemplo de Diagrama de Contexto en PlantUML
-*Así se ve el código que la IA te dará y el resultado que obtendrás:*
+## 🎨 Ejemplo de Diagrama de Contexto TGS (PlantUML)
+*Así se verá el diagrama que la IA te ayudará a generar:*
 
 ```plantuml
 @startuml Contexto_TGS_Muebles
@@ -157,3 +80,4 @@ note bottom of ENV
   EXCLUYE: Fabricacion propia
 end note
 @enduml
+
