@@ -130,7 +130,6 @@ graph TB
     A1 -->|Paga cuotas / Quejas| S6
     S6 -->|Cronograma pagos| A1
 
-    ----
 
 ## 🚀 2. LA HERRAMIENTA SECRETA: PlantUML + IA
 Olvídate de pasar horas arrastrando cajitas y alineando flechas en draw.io o Word. Vamos a usar **PlantUML**, una herramienta que convierte **texto en diagramas profesionales**. 
