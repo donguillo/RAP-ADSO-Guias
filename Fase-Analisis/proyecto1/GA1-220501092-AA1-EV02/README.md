@@ -10,7 +10,7 @@ Usa el **Prompt Maestro** que te dejamos en la [📄 Guía de Prompt para IA](./
 
 ### Paso B: Visualiza el Diagrama
 1. Copia el código que te dio la IA.
-2. Pégalo en el editor en vivo gratuito: **[planttext.com](https://www.planttext.com)**.
+2. Pégalo en el editor en vivo gratuito: **[PlantUML.com]([https://www.planttext.com](https://www.plantuml.com/plantuml/uml/))**.
 3. Haz clic en "Generate Diagram" y descarga la imagen en **PNG**.
 
 ### Paso C: Redacta el Documento
