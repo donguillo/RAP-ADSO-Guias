@@ -85,55 +85,7 @@ Indica claramente qué INCLUYE y qué EXCLUYE el software.
 ### Paso 8: Convierte a PDF y entrega
 Usa la plantilla de entrega disponible en este repositorio.
 
-## 🎨 Diagrama de Contexto (Opcional pero Recomendado)
-
-```mermaid
-graph TB
-    subgraph ENTORNO["🌍 ENTORNO"]
-        E1[Ley Protección Datos]
-        E2[DIAN - Facturación Electrónica]
-        E3[Proveedores]
-        E4[Competencia]
-    end
-
-    subgraph SISTEMA["⚙️ SISTEMA: Muebles No Te Sientes"]
-        S1[Registro Cliente]
-        S2[Venta Contado/Crédito]
-        S3[Evaluación Crédito]
-        S4[Control Inventario]
-        S5[Facturación]
-        S6[Cobranza]
-    end
-
-    subgraph ACTORES["👥 ACTORES"]
-        A1[Cliente]
-        A2[Vendedor]
-        A3[Analista Crédito]
-        A4[Bodeguero]
-        A5[Contador]
-        A6[Administrador]
-    end
-
-    %% Relaciones actores-sistema
-    A1 -->|Solicita mueble| S1
-    A2 -->|Registra venta| S2
-    A3 -->|Evalúa crédito| S3
-    A4 -->|Gestiona inventario| S4
-    A5 -->|Genera factura| S5
-    A6 -->|Ve reportes| S6
-
-    %% Relaciones sistema-entorno
-    S5 -->|Reporta| E2
-    S4 -->|Compra materia prima| E3
-    S1 -->|Protege datos| E1
-
-    %% Retroalimentación
-    A1 -->|Paga cuotas / Quejas| S6
-    S6 -->|Cronograma pagos| A1
-
-
-
-    # 🧩 Actividad 2: Identificación de Procesos Organizacionales (TGS)
+# 🧩 Actividad 2: Identificación de Procesos Organizacionales (TGS)
 **Código de Evidencia:** `GA1-220501092-AA1-EV02`  
 **Proyecto:** Muebles No Te Sientes  
 **Base para:** EV03 (Mapa de Procesos)
@@ -144,7 +96,7 @@ Identificar los **elementos que intervienen** en el software "Muebles No Te Sien
 ---
 
 ## 💡 1. CÓMO COMPRENDER (El Contexto)
-La TGS nos dice que todo sistema tiene elementos interconectados. Para esta actividad, no solo debes listarlos, sino mostrar cómo interactúan en un **Diagrama de Contexto**:
+La TGS nos dice que todo sistema tiene elementos interconectados. Para esta actividad, debemos mostrar cómo interactúan en un **Diagrama de Contexto**:
 
 | Elemento TGS | ¿Qué es? | Ejemplo en "Muebles No Te Sientes" |
 |--------------|----------|------------------------------------|
@@ -158,88 +110,13 @@ La TGS nos dice que todo sistema tiene elementos interconectados. Para esta acti
 ---
 
 ## ⚠️ 2. DÓNDE TODOS SE CONFUNDEN (¡Evita estos errores!)
-1. **Entregar solo texto sin diagrama:** La guía pide identificar elementos, y un **Diagrama de Contexto** es la mejor forma profesional de mostrar las fronteras del sistema.
-2. **Olvidar la Retroalimentación:** El 70% de los aprendices olvida la flecha que regresa del actor al sistema. *Sin retroalimentación, el sistema no mejora.*
+1. **Entregar solo texto sin diagrama:** Un Diagrama de Contexto es la forma más profesional de mostrar las fronteras del sistema.
+2. **Olvidar la Retroalimentación:** El 70% olvida la flecha que regresa del actor al sistema. *Sin retroalimentación, el sistema no mejora.*
 3. **No definir las fronteras:** Debes dejar claro qué hace el software y qué NO hace (ej: no fabricamos los muebles, solo los vendemos).
-4. **Copiar de Wikipedia:** El SENA usa detectores de plagio. Aplica los conceptos a la mueblería con tus propias palabras.
 
 ---
 
-## 🛠️ 3. CÓMO RESOLVER (Paso a Paso con IA + PlantUML)
-¡No necesitas dibujar a mano ni mover cajitas por horas! Usaremos **Inteligencia Artificial + PlantUML** para generar un diagrama profesional en 2 minutos.
+## 🎨 3. DIAGRAMA DE CONTEXTO (Renderizado en GitHub)
+*Este diagrama está escrito en **Mermaid**, por lo que GitHub lo dibuja automáticamente aquí:*
 
-### Paso A: Pide el código a la IA
-Usa el **Prompt Maestro** que te dejamos en la [📄 Guía de Prompt para IA](./GUIA_PROM_IA_PLANTUML.md).
 
-### Paso B: Visualiza el Diagrama
-1. Copia el código que te dio la IA.
-2. Pégalo en el editor en vivo gratuito: **[planttext.com](https://www.planttext.com)**.
-3. Haz clic en "Generate Diagram" y descarga la imagen en **PNG**.
-
-### Paso C: Redacta el Documento
-Usa la **[Plantilla de Entregable](./Plantilla_Entregable_EV02.docx)** de este repositorio. Pega tu diagrama y describe cada elemento con tus propias palabras.
-
----
-
-## 🎨 Ejemplo de Diagrama de Contexto TGS (PlantUML)
-*Así se verá el diagrama que la IA te ayudará a generar:*
-
-```plantuml
-@startuml Contexto_TGS_Muebles
-skinparam backgroundColor #FEFEFE
-skinparam defaultFontName Arial
-skinparam shadowing false
-
-title 🧩 Diagrama de Contexto TGS - Muebles No Te Sientes
-
-rectangle "🌍 ENTORNO" as ENV #FFEBEE {
-    component [Ley Proteccion\nDatos (1581/2012)] as ENV1
-    component [DIAN - Facturacion\nElectronica] as ENV2
-    component [Proveedores\nMadera/Telas] as ENV3
-}
-
-rectangle "⚙️ SISTEMA: Muebles No Te Sientes" as SYS #E8EAF6 {
-    component [Registro de\nClientes] as S1
-    component [Venta\nContado/Credito] as S2
-    component [Evaluacion\nde Credito] as S3
-    component [Control de\nInventario] as S4
-    component [Cobranza y\nCuotas] as S5
-    
-    S1 -right-> S2
-    S2 -right-> S3
-    S2 -down-> S4
-    S3 -down-> S5
-}
-
-rectangle "👥 ACTORES" as ACT #FFF9C4 {
-    actor "Cliente" as A1
-    actor "Vendedor" as A2
-    actor "Analista\nCredito" as A3
-    actor "Contador" as A4
-}
-
-A1 --> S1 : Solicita\nmueble
-A2 --> S2 : Registra\nventa
-A3 --> S3 : Evalua\ncredito
-A4 --> S2 : Genera\nfactura
-
-S2 --> ENV2 : Reporta\nfacturacion
-S4 --> ENV3 : Compra\nmateria prima
-S1 --> ENV1 : Protege\ndatos
-
-A1 --> S5 : Paga cuotas\n(Quejas/Encuestas)
-S5 --> A1 : Cronograma\npagos
-
-note right of SYS
-  🔄 **RETROALIMENTACION**
-  Pagos, quejas, encuestas
-  de satisfaccion
-end note
-
-note bottom of ENV
-  🚧 **FRONTERAS DEL SISTEMA**
-  INCLUYE: Ventas, credito,
-  inventario, cobranza
-  EXCLUYE: Fabricacion propia
-end note
-@enduml
