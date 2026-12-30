@@ -132,7 +132,8 @@ graph TB
     S6 -->|Cronograma pagos| A1
 
 
-    ## 🛠️ Otras Herramientas. CÓMO RESOLVER (Paso a Paso con IA + PlantUML)
+
+### 🛠️ Otras Herramientas. CÓMO RESOLVER (Paso a Paso con IA + PlantUML)
 ¡No necesitas dibujar a mano ni mover cajitas por horas! Usaremos **Inteligencia Artificial + PlantUML** para generar un diagrama profesional en 2 minutos.
 
 ### Paso A: Pide el código a la IA
