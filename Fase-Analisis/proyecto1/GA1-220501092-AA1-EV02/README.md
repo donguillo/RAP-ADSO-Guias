@@ -84,51 +84,7 @@ Indica claramente qué INCLUYE y qué EXCLUYE el software.
 ### Paso 8: Convierte a PDF y entrega
 Usa la plantilla de entrega disponible en este repositorio.
 
-## 🎨 Diagrama de Contexto (Opcional pero Recomendado)
 
-```mermaid
-graph TB
-    subgraph ENTORNO["🌍 ENTORNO"]
-        E1[Ley Protección Datos]
-        E2[DIAN - Facturación Electrónica]
-        E3[Proveedores]
-        E4[Competencia]
-    end
-
-    subgraph SISTEMA["⚙️ SISTEMA: Muebles No Te Sientes"]
-        S1[Registro Cliente]
-        S2[Venta Contado/Crédito]
-        S3[Evaluación Crédito]
-        S4[Control Inventario]
-        S5[Facturación]
-        S6[Cobranza]
-    end
-
-    subgraph ACTORES["👥 ACTORES"]
-        A1[Cliente]
-        A2[Vendedor]
-        A3[Analista Crédito]
-        A4[Bodeguero]
-        A5[Contador]
-        A6[Administrador]
-    end
-
-    %% Relaciones actores-sistema
-    A1 -->|Solicita mueble| S1
-    A2 -->|Registra venta| S2
-    A3 -->|Evalúa crédito| S3
-    A4 -->|Gestiona inventario| S4
-    A5 -->|Genera factura| S5
-    A6 -->|Ve reportes| S6
-
-    %% Relaciones sistema-entorno
-    S5 -->|Reporta| E2
-    S4 -->|Compra materia prima| E3
-    S1 -->|Protege datos| E1
-
-    %% Retroalimentación
-    A1 -->|Paga cuotas / Quejas| S6
-    S6 -->|Cronograma pagos| A1
 
 
 ## 🚀 2. LA HERRAMIENTA SECRETA: PlantUML + IA
